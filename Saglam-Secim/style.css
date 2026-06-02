@@ -1524,24 +1524,33 @@ html[data-initial-tab="contact"] #contact {
 
   /* --- Header & hamburger menu --- */
   .header {
-    padding: 12px 0;
+    padding: 0;
   }
 
   .header-inner {
     flex-wrap: wrap;
     align-items: center;
-    gap: 12px;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 15px 20px;
   }
 
   .logo-img {
-    width: 120px;
+    width: 140px;
     height: auto;
-    max-height: 56px;
+    max-height: 50px;
+    object-fit: contain;
   }
 
   .nav-toggle {
     display: flex;
     margin-left: auto;
+    width: 48px;
+    height: 48px;
+  }
+
+  .nav-toggle-icon {
+    font-size: 28px;
   }
 
   .main-nav {
@@ -1612,18 +1621,27 @@ html[data-initial-tab="contact"] #contact {
   }
 
   .hero-buttons {
-    flex-direction: column;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
     width: 100%;
     max-width: 100%;
-    gap: 12px;
+    gap: 10px;
   }
 
   .btn-hero-primary,
   .btn-hero-secondary {
-    width: 100%;
-    min-height: 48px;
-    padding: 14px 20px;
-    font-size: 1rem;
+    flex: 1 1 auto;
+    width: auto;
+    min-width: 0;
+    max-width: calc(50% - 5px);
+    min-height: unset;
+    padding: 8px 12px;
+    font-size: 0.875rem;
+    line-height: 1.3;
+    text-align: center;
   }
 
   .home-features {
@@ -1768,96 +1786,158 @@ html[data-initial-tab="contact"] #contact {
     padding: 16px;
   }
 
-  /* --- Support banner --- */
+  /* --- Support banner (UNEC) --- */
   .support-banner {
-    padding: 24px 0;
+    padding: 15px 10px;
   }
 
   .support-inner {
     flex-direction: column;
     align-items: center;
     text-align: center;
-    gap: 20px;
-    padding: 0 4px;
+    gap: 8px;
+    padding: 0;
   }
 
   .support-logo img {
-    width: 64px;
-    height: 64px;
+    width: auto;
+    max-width: 80px;
+    height: auto;
+    max-height: 56px;
+    padding: 4px;
+  }
+
+  .support-title {
+    font-size: 0.8125rem;
+    margin-bottom: 4px;
+    line-height: 1.3;
   }
 
   .support-contacts {
     align-items: center;
+    gap: 5px;
+    margin-bottom: 5px;
   }
 
   .support-contacts span {
     justify-content: center;
-    font-size: 0.9rem;
+    font-size: 0.75rem;
     text-align: center;
+    line-height: 1.35;
   }
 
   .support-social {
     justify-content: center;
+    gap: 5px;
+    margin-top: 0;
+  }
+
+  .support-social a {
+    width: 24px;
+    height: 24px;
+    font-size: 0.65rem;
   }
 
   .btn-support {
-    width: 100%;
-    max-width: 280px;
+    width: auto;
+    max-width: 100%;
     justify-content: center;
-    min-height: 48px;
+    min-height: unset;
+    padding: 8px 14px;
+    font-size: 0.8125rem;
+    margin-top: 2px;
   }
 
   /* --- Footer --- */
   .footer {
-    padding-top: 32px;
+    padding: 15px 10px 0;
   }
 
   .footer-inner {
     grid-template-columns: 1fr;
-    gap: 28px;
+    gap: 10px;
+    padding-bottom: 10px;
     text-align: center;
   }
 
   .footer-brand {
     align-items: center;
+    gap: 5px;
   }
 
   .footer-logo {
-    width: 80px;
+    width: auto;
+    max-width: 72px;
     height: auto;
+    max-height: 56px;
     margin: 0 auto;
   }
 
+  .footer-brand-name {
+    font-size: 0.8125rem;
+    line-height: 1.3;
+  }
+
   .footer-links {
-    grid-template-columns: 1fr;
-    gap: 20px;
-    text-align: center;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px 10px;
+    text-align: left;
+  }
+
+  .footer-col {
+    margin: 0;
+  }
+
+  .footer-col h4 {
+    font-size: 0.75rem;
+    margin-bottom: 4px;
+    line-height: 1.3;
+  }
+
+  .footer-col a {
+    font-size: 0.75rem;
+    padding: 1px 0;
+    line-height: 1.35;
   }
 
   .footer-social {
     grid-column: auto;
+    margin-top: 0;
+  }
+
+  .footer-social h4 {
+    font-size: 0.75rem;
+    margin-bottom: 4px;
+    line-height: 1.3;
   }
 
   .social-icons {
     justify-content: center;
+    gap: 5px;
+  }
+
+  .social-icons a {
+    width: 26px;
+    height: 26px;
+    font-size: 0.7rem;
   }
 
   .footer-bottom {
-    padding: 16px;
+    padding: 8px 10px;
   }
 
   .footer-bottom p {
-    font-size: 0.72rem;
-    line-height: 1.5;
-    padding: 0 8px;
+    font-size: 0.75rem;
+    line-height: 1.35;
+    padding: 0;
   }
 }
 
 /* ===== Responsive – Small phones (≤480px) ===== */
 @media (max-width: 480px) {
   .logo-img {
-    width: 100px;
-    max-height: 48px;
+    width: 140px;
+    max-height: 50px;
   }
 
   .hero-container h1 {
