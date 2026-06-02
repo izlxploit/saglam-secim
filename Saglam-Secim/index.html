@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <title>Sağlam Seçim – Zərərli vərdişlərə yox de!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      var tabs = ['home', 'smoking', 'alcohol', 'lungs', 'test', 'advice', 'statistics', 'contact'];
+      var id = window.location.hash.replace(/^#/, '');
+      if (tabs.indexOf(id) === -1) id = 'home';
+      document.documentElement.setAttribute('data-initial-tab', id);
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#home" class="logo" data-tab="home">
+        <img src="images/logo.png" alt="Sağlam Seçim Logo" class="logo-img">
+      </a>
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Menyunu aç"
+        aria-expanded="false"
+        aria-controls="mainNav"
+      >
+        <i class="fa-solid fa-bars nav-toggle-icon nav-toggle-open" aria-hidden="true"></i>
+        <i class="fa-solid fa-xmark nav-toggle-icon nav-toggle-close" aria-hidden="true"></i>
+      </button>
+      <nav class="nav main-nav" id="mainNav">
+        <a href="#home" class="nav-link" data-tab="home">Ana Səhifə</a>
+        <a href="#smoking" class="nav-link" data-tab="smoking">Siqaret</a>
+        <a href="#alcohol" class="nav-link" data-tab="alcohol">Alkoqol</a>
+        <a href="#lungs" class="nav-link" data-tab="lungs">Ağciyər Müqayisəsi</a>
+        <a href="#test" class="nav-link" data-tab="test">Test</a>
+        <a href="#advice" class="nav-link" data-tab="advice">Məsləhətlər</a>
+        <a href="#statistics" class="nav-link" data-tab="statistics">Statistika</a>
+        <a href="#contact" class="nav-link" data-tab="contact">Əlaqə</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Ana Səhifə -->
+    <section id="home" class="tab-content">
+      <div class="hero-wrapper">
+      <div class="hero-container">
+        <h1>
+          BU GÜN ETDİYİN <span class="text-green">SEÇİM</span><br>
+          SABAHINI MÜƏYYƏN EDİR
+        </h1>
+        <p>
+          Siqaret və alkoqol sağlamlığımıza ciddi zərər verir. Məlumatlan, risklərini qiymətləndir və
+          sağlam gələcəyə doğru ilk addımı at!
+        </p>
+        <div class="hero-buttons">
+          <button type="button" class="btn-hero-primary" data-tab="smoking">Ətraflı Məlumat</button>
+          <button type="button" class="btn-hero-secondary" data-tab="test">Testə Başla</button>
+        </div>
+      </div>
+      </div>
+
+      <div class="home-features">
+        <div class="container">
+          <div class="feature-grid">
+            <div class="feature-card">
+              <i class="fa-solid fa-clipboard-check feature-icon"></i>
+              <h3>Özünü qiymətləndir</h3>
+              <p>10 suallıq test ilə sağlamlıq risk səviyyənizi öyrənin.</p>
+            </div>
+            <div class="feature-card">
+              <i class="fa-solid fa-book-medical feature-icon"></i>
+              <h3>Elmi məlumat</h3>
+              <p>Siqaret və alkoqolun sağlamlığa təsiri barədə etibarlı faktlar.</p>
+            </div>
+            <div class="feature-card">
+              <i class="fa-solid fa-hand-holding-heart feature-icon"></i>
+              <h3>Dəstək al</h3>
+              <p>UNEC Psixologiya Mərkəzi ilə peşəkar yardım əldə edin.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Siqaret -->
+    <section id="smoking" class="tab-content">
+      <div class="container">
+        <div class="page-header">
+          <h1 class="page-title">Siqaretin Sağlamlığa Təsiri</h1>
+          <p class="page-intro">
+            Siqaret dünya üzrə qabaqlana bilən ölümün ən böyük səbəblərindən biridir. Dünya Səhiyyə Təşkilatına (DSÖ)
+            görə, siqaret tütünü 7000-dən çox kimyəvi maddə ehtiva edir, bunların 70-i birbaşa xərçəng yaradır.
+          </p>
+        </div>
+
+        <div class="content-with-image">
+          <div class="content-body">
+            <h2 class="content-subtitle"><i class="fa-solid fa-lungs"></i> Ağciyər xərçəngi</h2>
+            <p>Siqaret çəkmək ağciyər xərçəngi riskini 15–30 dəfə artırır. Xərçəngin 90%-dən çoxu siqaret çəkənlər arasında rast gəlinir.</p>
+            <ul class="content-list">
+              <li><i class="fa-solid fa-circle-xmark"></i> Xroniki obstructiv ağciyər xəstəliyi (XOAX)</li>
+              <li><i class="fa-solid fa-circle-xmark"></i> Emfizem və xroniki bronxit</li>
+              <li><i class="fa-solid fa-circle-xmark"></i> Nəfəs darlığı və azalmış ağciyər funksiyası</li>
+            </ul>
+
+            <h2 class="content-subtitle"><i class="fa-solid fa-heart-pulse"></i> Ürək-damar xəstəlikləri</h2>
+            <p>Siqaret qan damarlarını daraldır, qan laxtalanmasını artırır və ürək infarktı riskini 2–4 dəfə yüksəldir.</p>
+            <ul class="content-list">
+              <li><i class="fa-solid fa-circle-xmark"></i> Koronar arter xəstəliyi və hipertensiya</li>
+              <li><i class="fa-solid fa-circle-xmark"></i> İnsult və periferik damar xəstəliyi</li>
+              <li><i class="fa-solid fa-circle-xmark"></i> Anormal ürək ritmi</li>
+            </ul>
+
+            <h2 class="content-subtitle"><i class="fa-solid fa-brain"></i> Digər sağlamlıq riskləri</h2>
+            <ul class="content-list">
+              <li><i class="fa-solid fa-circle-xmark"></i> Ağız, boğaz, mədə və sidik kisəsi xərçəngi</li>
+              <li><i class="fa-solid fa-circle-xmark"></i> Osteoporoz və sümük sıxlığının azalması</li>
+              <li><i class="fa-solid fa-circle-xmark"></i> Reproduktiv problemlər və erkən doğuş</li>
+              <li><i class="fa-solid fa-circle-xmark"></i> İmmunitet sisteminin zəifləməsi</li>
+            </ul>
+          </div>
+          <div class="content-image">
+            <img src="images/smoking-info.png" alt="Siqaretin sağlamlığa təsiri">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Alkoqol -->
+    <section id="alcohol" class="tab-content">
+      <div class="container">
+        <div class="page-header">
+          <h1 class="page-title">Alkoqolun Sağlamlığa Təsiri</h1>
+          <p class="page-intro">
+            Alkoqolun həddindən artıq istifadəsi bütün dünyada 3 milyondan çox insanın hər il ölümünə səbəb olur.
+            DSÖ-yə görə, alkoqol 200-dən çox xəstəlik və zədələnmə ilə birbaşa əlaqəlidir.
+          </p>
+        </div>
+
+        <div class="info-cards-grid">
+          <div class="info-card">
+            <div class="info-card-icon"><i class="fa-solid fa-stethoscope"></i></div>
+            <h3>Qaraciyər zədələnməsi</h3>
+            <p>Alkoqol qaraciyər yağlanmasına, hepatitisə və sirrozaya səbəb olur. Xroniki istifadə qaraciyər çatışmazlığına aparır.</p>
+          </div>
+          <div class="info-card">
+            <div class="info-card-icon"><i class="fa-solid fa-brain"></i></div>
+            <h3>Beyin və sinir sistemi</h3>
+            <p>Alkoqol beyin hüceyrələrini zədələyir, yaddaş itkisinə, koordinasiya pozulmasına və asılılığa səbəb olur.</p>
+          </div>
+          <div class="info-card">
+            <div class="info-card-icon"><i class="fa-solid fa-heart-crack"></i></div>
+            <h3>Ürək-damar sistemi</h3>
+            <p>Həddindən artıq alkoqol hipertensiyaya, kardiyomiyopatiyaya və aritmiyaya («baygın ürək» sindromu) yol açır.</p>
+          </div>
+          <div class="info-card">
+            <div class="info-card-icon"><i class="fa-solid fa-shield-virus"></i></div>
+            <h3>İmmunitet zəifliyi</h3>
+            <p>Alkoqol immun sistemini zəiflədərək infeksiyalara və xərçəngə həssaslığı artırır.</p>
+          </div>
+          <div class="info-card">
+            <div class="info-card-icon"><i class="fa-solid fa-user-injured"></i></div>
+            <h3>Psixoloji təsir</h3>
+            <p>Depressiya, narahatlıq və intihar riski artır. Alkoqol asılılığı ailə və sosial münasibətləri pozur.</p>
+          </div>
+          <div class="info-card">
+            <div class="info-card-icon"><i class="fa-solid fa-car-burst"></i></div>
+            <h3>Sosial risklər</h3>
+            <p>Alkoqol səbəbindən yol-nəqliyyat qəzaları, zorakılıq və iş yerində qəzalar artır.</p>
+          </div>
+        </div>
+
+        <div class="alert-box">
+          <i class="fa-solid fa-triangle-exclamation"></i>
+          <p>
+            <strong>Xatırlatma:</strong> DSÖ-yə görə, alkoqol üçün tam təhlükəsiz doza yoxdur. Hətta az miqdarda istifadə
+            də sağlamlıq riskini artırır.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ağciyər Müqayisəsi -->
+    <section id="lungs" class="tab-content">
+      <div class="container">
+        <div class="page-header">
+          <h1 class="page-title">Ağciyər Müqayisəsi</h1>
+          <p class="page-intro">
+            Siqaret çəkmək ağciyərləri ciddi şəkildə zədələyir. Aşağıda sağlam ağciyər ilə siqaret çəkənin ağciyəri
+            arasındakı fərqi görə bilərsiniz.
+          </p>
+        </div>
+
+        <div class="comparison-grid">
+          <div class="comparison-card comparison-healthy">
+            <div class="comparison-image">
+              <img src="images/lung-healthy.png" alt="Sağlam ağciyər">
+            </div>
+            <div class="comparison-label">
+              <i class="fa-solid fa-circle-check"></i> Sağlam Ağciyər
+            </div>
+            <p class="comparison-desc">
+              Sağlam ağciyərlər çəhrayı rəngdə, elastik və təmizdir. Alveol adlanan kiçik hava kisələri oksigeni
+              qanə keçirir və karbon qazını xaric edir. Nəfəs alma rahat və effektivdir.
+            </p>
+            <ul class="comparison-list">
+              <li><i class="fa-solid fa-check"></i> Yüksək oksigen mübadiləsi</li>
+              <li><i class="fa-solid fa-check"></i> Təmiz hava yolları</li>
+              <li><i class="fa-solid fa-check"></i> Normal ağciyər həcmi</li>
+            </ul>
+          </div>
+
+          <div class="comparison-card comparison-smoker">
+            <div class="comparison-image">
+              <img src="images/lung-smoker.png" alt="Siqaret çəkənin ağciyəri">
+            </div>
+            <div class="comparison-label">
+              <i class="fa-solid fa-circle-xmark"></i> Siqaret Çəkənin Ağciyəri
+            </div>
+            <p class="comparison-desc">
+              Siqaret çəkənlərin ağciyərləri qara rəngə çevrilir, alveol strukturu pozulur və xroniki iltihab yaranır.
+              Tar və kimyəvi maddələr ağciyər toxumasını məhv edir.
+            </p>
+            <ul class="comparison-list">
+              <li><i class="fa-solid fa-xmark"></i> Azalmış oksigen tutumu</li>
+              <li><i class="fa-solid fa-xmark"></i> Xronik bronxit və XOAX</li>
+              <li><i class="fa-solid fa-xmark"></i> Xərçəng riski 15–30 dəfə artır</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Test -->
+    <section id="test" class="tab-content">
+      <div class="container test-layout">
+      <div class="main-grid">
+
+        <!-- Left: Test Interface -->
+        <section class="test-section">
+          <div class="test-header">
+            <h1 class="test-title">ÖZÜNÜ QİYMƏTLƏNDİR</h1>
+            <p class="test-subtitle">Aşağıdakı suallara cavab verərək sağlamlıq risk səviyyənizi öyrənin və fərdi tövsiyələr alın.</p>
+          </div>
+
+          <div class="stepper" id="stepper">
+            <div class="step step-questions active" id="stepQuestions" data-step="1">
+              <div class="step-circle">1</div>
+              <span class="step-label">Suallar</span>
+            </div>
+            <div class="step-line"></div>
+            <div class="step step-result" id="stepResult" data-step="2">
+              <div class="step-circle">2</div>
+              <span class="step-label">Nəticə</span>
+            </div>
+            <div class="step-line"></div>
+            <div class="step step-advice" id="stepAdvice" data-step="3">
+              <div class="step-circle">3</div>
+              <span class="step-label">Tövsiyələr</span>
+            </div>
+          </div>
+
+          <div class="question-card" id="questionCard">
+            <div id="quizActive">
+              <span class="question-tag" id="questionTag">SUAL 1 / 10</span>
+              <h2 class="question-text" id="questionText">Siqaret çəkirsinizmi?</h2>
+
+              <div class="options-grid" id="optionsGrid"></div>
+
+              <div class="question-nav">
+                <button class="btn btn-outline hidden" id="prevBtn">
+                  <i class="fa-solid fa-arrow-left"></i> Əvvəlki sual
+                </button>
+                <button class="btn btn-primary" id="nextBtn" disabled>
+                  Növbəti sual <i class="fa-solid fa-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+
+            <div id="quizComplete" class="quiz-complete hidden">
+              <div class="quiz-complete-icon">
+                <i class="fa-solid fa-circle-check"></i>
+              </div>
+              <h2 class="quiz-complete-title">Test tamamlandı!</h2>
+              <p class="quiz-complete-text">
+                Cavablarınız uğurla qeydə alındı. Fərdi nəticənizi sağ paneldə, tövsiyələri isə aşağıda görə bilərsiniz.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Right: Results Panel -->
+        <aside class="results-panel">
+          <div class="results-header">
+            <i class="fa-solid fa-wand-magic-sparkles confetti"></i>
+            <h2 class="results-title">NƏTİCƏNİZ</h2>
+            <i class="fa-solid fa-wand-magic-sparkles confetti"></i>
+          </div>
+
+          <div class="risk-summary risk-low" id="riskSummary">
+            <div class="risk-main">
+              <div class="risk-icon" id="riskIcon">
+                <i class="fa-solid fa-shield-halved"></i>
+              </div>
+              <div class="risk-info">
+                <p class="risk-label">Risk səviyyəniz:</p>
+                <p class="risk-level" id="riskLevel">—</p>
+                <p class="risk-message" id="riskMessage">Testi tamamlayın ki, fərdi risk səviyyənizi öyrənəsiniz.</p>
+              </div>
+            </div>
+            <div class="score-card">
+              <span class="score-label">Toplam bal:</span>
+              <span class="score-value" id="scoreValue">— / 100</span>
+              <div class="score-bar">
+                <div class="score-bar-fill" id="scoreBarFill" style="width: 0%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="analysis-section">
+            <h3 class="section-heading">NƏTİCƏNİN TƏHLİLİ</h3>
+
+            <div class="analysis-item" data-category="smoking">
+              <div class="analysis-header">
+                <i class="fa-solid fa-lungs analysis-icon"></i>
+                <span class="analysis-name">Siqaret istifadəsi</span>
+                <span class="status-badge status-low" id="status-smoking">—</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill fill-low" id="progress-smoking" style="width: 0%;"></div>
+              </div>
+            </div>
+
+            <div class="analysis-item" data-category="alcohol">
+              <div class="analysis-header">
+                <i class="fa-solid fa-wine-bottle analysis-icon"></i>
+                <span class="analysis-name">Alkoqol istifadəsi</span>
+                <span class="status-badge status-low" id="status-alcohol">—</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill fill-low" id="progress-alcohol" style="width: 0%;"></div>
+              </div>
+            </div>
+
+            <div class="analysis-item" data-category="stress">
+              <div class="analysis-header">
+                <i class="fa-solid fa-brain analysis-icon"></i>
+                <span class="analysis-name">Stress idarəetməsi</span>
+                <span class="status-badge status-low" id="status-stress">—</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill fill-low" id="progress-stress" style="width: 0%;"></div>
+              </div>
+            </div>
+
+            <div class="analysis-item" data-category="lifestyle">
+              <div class="analysis-header">
+                <i class="fa-solid fa-heart-pulse analysis-icon"></i>
+                <span class="analysis-name">Sağlam həyat tərzi</span>
+                <span class="status-badge status-low" id="status-lifestyle">—</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill fill-low" id="progress-lifestyle" style="width: 0%;"></div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <div class="recommendations-section hidden" id="recommendationsSection" aria-live="polite">
+        <div class="recommendations-box">
+          <h3 class="section-heading">TÖVSİYƏLƏR</h3>
+          <ul class="recommendations-list" id="recommendationsList"></ul>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <!-- Məsləhətlər -->
+    <section id="advice" class="tab-content">
+      <div class="container">
+        <div class="page-header">
+          <h1 class="page-title">Zərərli Vərdişlərdən İmtina Məsləhətləri</h1>
+          <p class="page-intro">
+            Pis vərdişlərdən imtina çətin, lakin mümkün prosesdir. Aşağıdakı praktik addımlar sizə yol göstərə bilər.
+          </p>
+        </div>
+
+        <div class="tips-grid">
+          <div class="tip-card">
+            <div class="tip-icon"><i class="fa-solid fa-bullseye"></i></div>
+            <h3>Məqsəd qoyun</h3>
+            <p>İmtina tarixi müəyyən edin və kiçik, əldə edilə bilən hədəflər qoyun. Hər uğur sizi irəli aparır.</p>
+          </div>
+          <div class="tip-card">
+            <div class="tip-icon"><i class="fa-solid fa-users"></i></div>
+            <h3>Dəstək axtarın</h3>
+            <p>Ailə, dostlar və ya peşəkar psixoloqlardan kömək istəyin. UNEC Psixologiya Mərkəzi sizin yanınızdadır.</p>
+          </div>
+          <div class="tip-card">
+            <div class="tip-icon"><i class="fa-solid fa-person-running"></i></div>
+            <h3>Alternativ tapın</h3>
+            <p>Stressli anlarda idman, nəfəs məşqləri və ya musiqi dinləmə kimi sağlam alternativlər seçin.</p>
+          </div>
+          <div class="tip-card">
+            <div class="tip-icon"><i class="fa-solid fa-ban"></i></div>
+            <h3>Tetikleyicilərdən qaçın</h3>
+            <p>Sizi siqaret və ya alkoqol istəyinə sövq edən mühitlərdən və insanlardan müvəqqəti uzaqlaşın.</p>
+          </div>
+          <div class="tip-card">
+            <div class="tip-icon"><i class="fa-solid fa-glass-water"></i></div>
+            <h3>Sağlam həyat tərzi</h3>
+            <p>Düzgün qidalanın, kifayət qədər yuxuyun və gündəlik fiziki fəaliyyətlə məşğul olun.</p>
+          </div>
+          <div class="tip-card">
+            <div class="tip-icon"><i class="fa-solid fa-rotate-left"></i></div>
+            <h3>Geri dönüş normaldır</h3>
+            <p>Əgər yenidən sürüşsəniz, özünüzü günahlandırmayın. Yenidən başlamaq uğurun bir hissəsidir.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Statistika -->
+    <section id="statistics" class="tab-content">
+      <div class="container">
+        <div class="page-header">
+          <h1 class="page-title">Qlobal Statistika</h1>
+          <p class="page-intro">
+            Dünya Səhiyyə Təşkilatı (DSÖ) və digər beynəlxalq təşkilatların məlumatları zərərli vərdişlərin miqyasını aydın göstərir.
+          </p>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <i class="fa-solid fa-smoking stat-icon"></i>
+            <span class="stat-number">8 milyon</span>
+            <span class="stat-label">Hər il siqaretdən ölən insan sayı (DSÖ)</span>
+          </div>
+          <div class="stat-card">
+            <i class="fa-solid fa-wine-glass stat-icon"></i>
+            <span class="stat-number">3 milyon</span>
+            <span class="stat-label">Hər il alkoqol səbəbindən ölüm (DSÖ)</span>
+          </div>
+          <div class="stat-card">
+            <i class="fa-solid fa-globe stat-icon"></i>
+            <span class="stat-number">1.3 milyard</span>
+            <span class="stat-label">Dünyada siqaret çəkən insan sayı</span>
+          </div>
+          <div class="stat-card">
+            <i class="fa-solid fa-lungs stat-icon"></i>
+            <span class="stat-number">90%</span>
+            <span class="stat-label">Ağciyər xərçəngi hallarının siqaret ilə əlaqəsi</span>
+          </div>
+          <div class="stat-card">
+            <i class="fa-solid fa-heart-crack stat-icon"></i>
+            <span class="stat-number">17.9 milyon</span>
+            <span class="stat-label">Hər il ürək-damar xəstəliklərindən ölüm</span>
+          </div>
+          <div class="stat-card">
+            <i class="fa-solid fa-hourglass-half stat-icon"></i>
+            <span class="stat-number">10 il</span>
+            <span class="stat-label">Siqaret çəkmə orta həyat müddətini qısaldır</span>
+          </div>
+        </div>
+
+        <p class="stats-source">
+          <i class="fa-solid fa-info-circle"></i>
+          Mənbə: Dünya Səhiyyə Təşkilatı (WHO), 2024–2025 məlumatları.
+        </p>
+      </div>
+    </section>
+
+    <!-- Əlaqə -->
+    <section id="contact" class="tab-content">
+      <div class="container">
+        <div class="page-header">
+          <h1 class="page-title">Bizimlə Əlaqə</h1>
+          <p class="page-intro">
+            Suallarınız, təklifləriniz və ya dəstək ehtiyacınız varsa, bizimlə əlaqə saxlayın.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="contact-item">
+              <i class="fa-solid fa-envelope"></i>
+              <div>
+                <h4>E-poçt</h4>
+                <p>shafahat.abdullayeva@unec.edu.az</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fa-solid fa-phone"></i>
+              <div>
+                <h4>Telefon</h4>
+                <p>+994 12 492 59 14</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <div>
+                <h4>Ünvan</h4>
+                <p>Azərbaycan Dövlət İqtisad Universiteti,
+                  İstiqlaliyyət
+                  küç. 6, Bakı şəhəri, əsas tədris binası, otaq nömrasi 327</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fa-solid fa-clock"></i>
+              <div>
+                <h4>İş saatları</h4>
+                <p>Bazar ertəsi – Cümə: 09:00 – 18:00</p>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form">
+            <div class="form-group">
+              <label for="contactName">Ad Soyad</label>
+              <input type="text" id="contactName" name="name" placeholder="Adınızı daxil edin">
+            </div>
+            <div class="form-group">
+              <label for="contactEmail">E-poçt</label>
+              <input type="email" id="contactEmail" name="email" placeholder="email@example.com">
+            </div>
+            <div class="form-group">
+              <label for="contactMessage">Mesaj</label>
+              <textarea id="contactMessage" name="message" rows="5" placeholder="Mesajınızı yazın..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">
+              Göndər <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Support Banner -->
+  <section class="support-banner">
+    <div class="container support-inner">
+      <div class="support-logo">
+        <img src="images/unec-logo.png" alt="UNEC Psixologiya Mərkəzi Logo">
+      </div>
+      <div class="support-info">
+        <h3 class="support-title">UNEC PSİXOLOGİYA MƏRKƏZİ</h3>
+        <div class="support-contacts">
+          <span><i class="fa-solid fa-phone"></i> +994 12 492 59 14</span>
+          <span><i class="fa-solid fa-envelope"></i> shafahat.abdullayeva@unec.edu.az</span>
+          <span><i class="fa-solid fa-location-dot"></i> ADİU, Əsas tədris binası</span>
+        </div>
+        <div class="support-social">
+            <a href="https://www.facebook.com/unecedu" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/uneceduaz/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://unec.edu.az" target="_blank" rel="noopener noreferrer" aria-label="UNEC veb saytı"><i class="fa-brands fa-google"></i></a>
+        </div>
+      </div>
+      <a href="#contact" class="btn btn-primary btn-support" data-tab="contact">Dəstək Al</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="images/logo1.png" alt="Sağlam Seçim Logo" class="footer-logo">
+        <span class="footer-brand-name">SAĞLAM SEÇİM</span>
+      </div>
+
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Səhifələr</h4>
+          <a href="#home" data-tab="home">Ana Səhifə</a>
+          <a href="#smoking" data-tab="smoking">Siqaret</a>
+          <a href="#alcohol" data-tab="alcohol">Alkoqol</a>
+          <a href="#test" data-tab="test">Test</a>
+        </div>
+        <div class="footer-col">
+          <h4>Məlumat</h4>
+          <a href="#advice" data-tab="advice">Məsləhətlər</a>
+          <a href="#statistics" data-tab="statistics">Statistika</a>
+          <a href="#lungs" data-tab="lungs">Ağciyər Müqayisəsi</a>
+          <a href="#contact" data-tab="contact">Əlaqə</a>
+        </div>
+        <div class="footer-col">
+          <h4>Dəstək</h4>
+          <a href="#contact">UNEC Psixologiya</a>
+        </div>
+      </div>
+
+      <div class="footer-social">
+        <h4>BİZİ İZLƏYİN</h4>
+        <div class="social-icons">
+          <a href="https://www.facebook.com/unecedu" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/uneceduaz/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://unec.edu.az" target="_blank" rel="noopener noreferrer" aria-label="UNEC veb saytı"><i class="fa-brands fa-google"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 Sağlam Seçim. Bütün hüquqlar qorunur. | Sponsor: UNEC Psixologiya Mərkəzi</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
